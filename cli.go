@@ -14,9 +14,6 @@ import (
 	"ofam.dev/oden"
 )
 
-// Version is o-proj's reported version.
-const Version = "0.2.0"
-
 // Namespace is the singular namespace o-proj declares.
 const Namespace = "proj"
 
