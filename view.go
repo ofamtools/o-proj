@@ -263,7 +263,7 @@ func (u *UI) helpLines() []string {
 	var lines []string
 	lines = append(lines, "Normal mode bindings:")
 	for _, bd := range u.Bindings {
-		if bd.Mode != "normal" || bd.Hidden || len(bd.Keys) == 0 {
+		if bd.Mode != "normal" || len(bd.Keys) == 0 {
 			continue
 		}
 		keys := strings.Join(bd.Keys, " ")
@@ -276,7 +276,7 @@ func (u *UI) helpLines() []string {
 	lines = append(lines, "", "Input / Form / Palette Readline bindings:")
 	seen := map[string]bool{}
 	for _, bd := range u.Bindings {
-		if bd.Mode != "input" || bd.Hidden || len(bd.Keys) == 0 {
+		if bd.Mode != "input" || len(bd.Keys) == 0 {
 			continue
 		}
 		k := strings.Join(bd.Keys, " ")
